@@ -46,3 +46,9 @@ All descriptive answers in the assignment PDF:
 - **Q1-4 (Most Complex Python Code):** [OmniGuard AML - graphs_investigation.py](https://github.com/akcodes-py/omniguard-aml/blob/main/src/omniguard/graphs_investigation.py) (paired with [verifier.py](https://github.com/akcodes-py/omniguard-aml/blob/main/src/omniguard/verifier.py))
 - **Q1-5 (Most Complex Database Code):** [VigilMesh - audit.py](https://github.com/akcodes-py/VigilMesh/blob/main/app/core/audit.py) (paired with [approvals.py](https://github.com/akcodes-py/VigilMesh/blob/main/app/core/approvals.py))
 - **Assignment 3 (Project I Am Proud Of):** [VigilMesh](https://github.com/akcodes-py/VigilMesh)
+
+## Reference
+
+Code patterns and information were adapted from GeeksforGeeks, Medium articles,
+and official documentation (FastAPI, pandas, SQLite). All code was written and
+debugged by me.
