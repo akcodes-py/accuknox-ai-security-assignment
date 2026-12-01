@@ -3,20 +3,6 @@
 
 Submitted by **Atul Kumar** (Final-year B.Tech CSE'27, RKGIT Ghaziabad)
 
-## Written Solutions (Q1-4, Q1-5, Assignment 2 & Assignment 3)
-
-All descriptive answers in the assignment PDF:
-
-- **Assignment PDF (GitHub):** [Atul_Kumar_AccuKnox_Assignment.pdf](./Atul_Kumar_AccuKnox_Assignment.pdf)
-- **Assignment PDF (Google Drive Mirror):** [View on Google Drive](https://drive.google.com/file/d/16l5afqAd8oy_MbnFhDVbXz5wFvfX9-T2/view?usp=sharing)
-- **Walkthrough Video (4 min):** [Watch on Google Drive](PASTE_DRIVE_VIDEO_LINK)
-
-### Referenced Repositories
-- **Q1-4 (Most Complex Python Code):** [OmniGuard AML - graphs_investigation.py](https://github.com/akcodes-py/omniguard-aml/blob/main/src/omniguard/graphs_investigation.py) (paired with [verifier.py](https://github.com/akcodes-py/omniguard-aml/blob/main/src/omniguard/verifier.py))
-- **Q1-5 (Most Complex Database Code):** [VigilMesh - audit.py](https://github.com/akcodes-py/VigilMesh/blob/main/app/core/audit.py) (paired with [approvals.py](https://github.com/akcodes-py/VigilMesh/blob/main/app/core/approvals.py))
-- **Assignment 3 (Project I Am Proud Of):** [VigilMesh](https://github.com/akcodes-py/VigilMesh)
-
----
 
 ## Coding Solutions (Assignment 1: Q1-1 to Q1-3)
 
@@ -46,3 +32,15 @@ accuknox-ai-security-assignment/
     ├── q2_scores/
     └── q3_csv_import/
 ```
+## Written Solutions (Q1-4, Q1-5, Assignment 2 & Assignment 3)
+
+All descriptive answers in the assignment PDF:
+
+- **Assignment PDF (GitHub):** [Atul_Kumar_AccuKnox_Assignment.pdf](./Atul_Kumar_AccuKnox_Assignment.pdf)
+- **Assignment PDF (Google Drive Mirror):** [View on Google Drive](https://drive.google.com/file/d/16l5afqAd8oy_MbnFhDVbXz5wFvfX9-T2/view?usp=sharing)
+- **Walkthrough Video (4 min):** [Watch on Google Drive](PASTE_DRIVE_VIDEO_LINK)
+
+### Referenced Repositories
+- **Q1-4 (Most Complex Python Code):** [OmniGuard AML - graphs_investigation.py](https://github.com/akcodes-py/omniguard-aml/blob/main/src/omniguard/graphs_investigation.py) (paired with [verifier.py](https://github.com/akcodes-py/omniguard-aml/blob/main/src/omniguard/verifier.py))
+- **Q1-5 (Most Complex Database Code):** [VigilMesh - audit.py](https://github.com/akcodes-py/VigilMesh/blob/main/app/core/audit.py) (paired with [approvals.py](https://github.com/akcodes-py/VigilMesh/blob/main/app/core/approvals.py))
+- **Assignment 3 (Project I Am Proud Of):** [VigilMesh](https://github.com/akcodes-py/VigilMesh)
