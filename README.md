@@ -50,5 +50,7 @@ All descriptive answers in the assignment PDF:
 ## Reference
 
 Code patterns and information were adapted from GeeksforGeeks, Medium articles,
-and official documentation (FastAPI, pandas, SQLite). All code was written and
+and official documentation (FastAPI, pandas, SQLite, AWS blogs). All code was written and
 debugged by me.
+
+Also from the README.md of my project that are wriitern using the AI assist  but the code and  solution are writtern by my understanding and in my words  and understandings.
