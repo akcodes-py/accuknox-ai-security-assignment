@@ -38,7 +38,7 @@ All descriptive answers in the assignment PDF:
 
 - **Assignment PDF (GitHub):** [Atul_Kumar_AccuKnox_Assignment.pdf](./Atul_Kumar_AccuKnox_Assignment.pdf)
 - **Assignment PDF (Google Drive Mirror):** [View on Google Drive](https://drive.google.com/file/d/16l5afqAd8oy_MbnFhDVbXz5wFvfX9-T2/view?usp=sharing)
-- **Walkthrough Video (4 min):** [Watch on Google Drive](PASTE_DRIVE_VIDEO_LINK)
+- **Walkthrough Video (4 min):** [Watch on Google Drive](https://drive.google.com/file/d/1SBp4-ExxTZQpw2vKpUmH9Rxn6cZJCs6p/view?usp=sharing)
 
 ### Referenced Repositories
 - **Q1-4 (Most Complex Python Code):** [OmniGuard AML - graphs_investigation.py](https://github.com/akcodes-py/omniguard-aml/blob/main/src/omniguard/graphs_investigation.py) (paired with [verifier.py](https://github.com/akcodes-py/omniguard-aml/blob/main/src/omniguard/verifier.py))
