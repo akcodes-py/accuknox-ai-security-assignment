@@ -2,3 +2,5 @@ requests
 matplotlib
 pytest
 pandas
+fastapi
+uvicorn

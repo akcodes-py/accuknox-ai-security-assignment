@@ -71,7 +71,7 @@ try:
     read = 0
     invalid = 0
 
-    with open('person-40.csv', newline='', encoding='utf-8-sig') as file:
+    with open('people-40.csv', newline='', encoding='utf-8-sig') as file:
         for row in csv.DictReader(file):
             read += 1
             cleaned = clean_row(row)
