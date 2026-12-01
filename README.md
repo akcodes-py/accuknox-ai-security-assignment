@@ -1,6 +1,8 @@
 
 # AccuKnox AI Security Engineer Trainee Assignment
 
+ **Problem Statement pdf :** [View on Google Drive](https://docs.google.com/document/d/17RGcw7CI6Ge0Ucfe3KdKrVlr9AiS9HEP5iZS4Py_zec/edit?tab=t.0)
+
 Submitted by **Atul Kumar** (Final-year B.Tech CSE'27, RKGIT Ghaziabad)
 
 
@@ -37,7 +39,7 @@ accuknox-ai-security-assignment/
 All descriptive answers in the assignment PDF:
 
 - **Assignment PDF (GitHub):** [Atul_Kumar_AccuKnox_Assignment.pdf](./Atul_Kumar_AccuKnox_Assignment.pdf)
-- **Assignment PDF (Google Drive Mirror):** [View on Google Drive](https://drive.google.com/file/d/16l5afqAd8oy_MbnFhDVbXz5wFvfX9-T2/view?usp=sharing)
+- **Assignment PDF :** [View on Google Drive](https://drive.google.com/file/d/16l5afqAd8oy_MbnFhDVbXz5wFvfX9-T2/view?usp=sharing)
 - **Walkthrough Video (4 min):** [Watch on Google Drive](https://drive.google.com/file/d/1SBp4-ExxTZQpw2vKpUmH9Rxn6cZJCs6p/view?usp=sharing)
 
 ### Referenced Repositories
